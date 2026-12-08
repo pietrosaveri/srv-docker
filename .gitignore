@@ -32,3 +32,6 @@ spione/
 
 # BandiRadar runtime state (DB, documents, reports, dashboard)
 BandiRadarSeizury/state/
+
+# Lorekeeper runtime state (company memory, accounts and encryption key, caches)
+Lorekeeper/state/
